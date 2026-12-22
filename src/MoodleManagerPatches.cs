@@ -114,8 +114,8 @@ static class MoodleManagerPatches
                 stage++;
             }
             else if (stage == 1 && inst.Calls(
-                typeof(MoodleManager).GetMethod(nameof(MoodleManager.AddMoodle)
-            )))
+                typeof(MoodleManager).GetMethod(nameof(MoodleManager.AddMoodle))
+            ))
             {
                 stage++;
             }
